@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Square Calculator</title>
+
+    <style>
+        body {
+            background-color: #000080;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        textarea {
+            font-size: 18px;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        a {
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Square Calculator</h1>
+
+    <textarea id="moshe"></textarea>
+
+    <br><br>
+
+    <button onclick="foo()">Square it!</button>
+
+    <br><br>
+
+
+    <script>
+        function foo() {
+            document.getElementById("moshe").value =
+                document.getElementById("moshe").value *
+                document.getElementById("moshe").value;
+        }
+    </script>
+
+</body>
+</html>
